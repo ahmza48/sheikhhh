@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(du -sh .claude/skills/*)",
+      "Bash(du -sh .claude/skills)",
+      "Bash(mkdir -p \"G:/repos/nikkahfying/.claude/skills\")",
+      "Bash(cp -r \"C:/Users/ahmza/AppData/Local/Temp/claude/G--repos-nikkahfying/643b0107-a7d7-4b5e-8121-bcd783e46980/scratchpad/ui-ux-pro-max-skill/.claude/skills/\"* \"G:/repos/nikkahfying/.claude/skills/\")"
+    ]
+  }
+}
